@@ -20,7 +20,7 @@
 <br><br>
 
 <sub><b>BACK-END & DATA</b></sub><br>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres, python, r&theme=dark" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,python&theme=dark" />
 <br><br>
 
 <sub><b>TOOLING & TESTING</b></sub><br>
