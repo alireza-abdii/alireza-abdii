@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E1B4B&height=200&section=header&text=ALIREZA%20ABDI&fontSize=40&fontColor=D4AF37&fontAlignY=42&animation=fadeIn&desc=Frontend%20Developer&descAlignY=62&descSize=18&descColor=E5E7EB" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1E1B4B&height=200&section=header&text=ALIREZA%20ABDI&fontSize=40&fontColor=D4AF37&fontAlignY=42&animation=fadeIn&desc=Software%20Developer&descAlignY=62&descSize=18&descColor=E5E7EB" width="100%"/>
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=18&duration=3000&pause=900&color=D4AF37&center=true&vCenter=true&width=600&lines=React+%E2%80%A2+Next.js+%E2%80%A2+TypeScript;Turning+designs+into+seamless+interfaces;Crafting+scalable+web+applications;Optimizing+performance+for+production;Delivering+premium+digital+experiences" />
 
 <br>
